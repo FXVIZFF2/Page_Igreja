@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#login-page {
+    width: 100%;
+    max-width: 420px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+header p {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+nav {
+    padding: 10px 20px;
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+}
+
+.links {
+    text-decoration: none;
+    font-size: 1rem;
+    color: black;
+    transition: color 0.3s;
+}
+
+.links:hover {
+    color: grey;
+}
+
+main {
+    padding: 24px 20px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group label {
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.input-group input {
+    padding: 10px;
+    border: 1.5px solid black;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    margin-top: 8px;
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #333;
+}
+
+footer {
+    padding: 15px 20px;
+    border-top: 2px solid black;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.inline-link {
+    color: black;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.inline-link:hover {
+    color: grey;
+}
+.status-msg {
+    margin-top: 4px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-align: center;
+    min-height: 1.2em;
+}

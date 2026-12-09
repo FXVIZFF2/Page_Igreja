@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Seu CSS por último -->
+    <link rel="stylesheet" href="src/css/login.css">
+    <script src="src/js/login.js" defer></script>
+    <title>Vidas Para Cristo - Assembleia de Deus</title>
+</head>
+<body>
+    <div id="login-page">
+        <header>
+            <h1>Realize seu cadastro</h1>
+            <p>Vidas Para Cristo - Assembleia de Deus</p>
+        </header>
+
+        <nav>
+            <a href="index.html" class="links">Voltar ao início</a>
+        </nav>
+
+        <main>
+            <form action="#" method="post" class="auth-form">
+    <div class="mb-2">
+        <label for="nome" class="form-label fw-bold">Nome completo</label>
+        <input type="text" id="nome" name="nome" class="form-control border-dark" placeholder="Digite seu nome" required>
+    </div>
+
+    <div class="mb-2">
+        <label for="email" class="form-label fw-bold">E-mail</label>
+        <input type="email" id="email" name="email" class="form-control border-dark" placeholder="seuemail@exemplo.com" required>
+    </div>
+
+    <div class="mb-2">
+        <label for="senha" class="form-label fw-bold">Senha</label>
+        <input type="password" id="senha" name="senha" class="form-control border-dark" placeholder="Crie uma senha" required>
+    </div>
+
+    <button type="submit" class="btn btn-dark w-100">Cadastrar</button>
+    <p id="mensagem-status" class="status-msg" aria-live="polite"></p>
+</form>
+        </main>
+
+        <footer>
+            <p>Já possui conta? <a href="#" id="btn-login" class="inline-link">Fazer login</a></p>
+        </footer>
+    </div>
+</body>
+</html>
