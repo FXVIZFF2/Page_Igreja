@@ -72,3 +72,10 @@ footer{
     color: grey;
     transition: 0.5s;
 }
+#login_div{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid black;
+    position: absolute;
+    right: 20px;
+}
