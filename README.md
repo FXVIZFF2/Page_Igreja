@@ -4,11 +4,9 @@ Aplicação web institucional desenvolvida como projeto final do 1º ano do curs
 
 ## Demonstração
 
-- **Aplicação online:** [Clique aqui para acessar o projeto](https://seu-usuario.github.io/seu-repositorio/)
+- **Aplicação online:** [Clique aqui para acessar o projeto](pageigrejavdcristo.vercel.app)
 - **Repositório no GitHub:** [github.com/seu-usuario/seu-repositorio](https://github.com/seu-usuario/seu-repositorio)
-
-> *Substitua os links acima pelas URLs reais do seu repositório e da sua hospedagem antes de publicar.*
-
+  
 ---
 
 ## Funcionalidades
