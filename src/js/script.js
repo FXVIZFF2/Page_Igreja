@@ -3,7 +3,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const avisoContribuicao = document.querySelector("#aviso-contribuicao");
     const secoes = document.querySelectorAll("main section[id]");
     const linksNav = document.querySelectorAll("nav a.links");
+    const listaProgramacao = document.querySelector("#lista-programacao");
 
+    renderizarProgramacao(programacaoCultos, listaProgramacao);
     // 1. Manipulação do DOM ao clicar no botão de orientações de contribuição
     if (btnContribuicao && avisoContribuicao) {
         let orientacaoVisivel = false;
@@ -14,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (orientacaoVisivel) {
                 avisoContribuicao.className = "alert alert-info mt-3 mb-0 small";
                 avisoContribuicao.textContent =
-                    "As contribuições podem ser entregues presencialmente na igreja ou consultadas com a secretaria após os cultos.";
+                    "As contribuições podem ser entregues presencialmente na igreja no momento do Dizimo ou após os cultos.";
                 btnContribuicao.textContent = "Ocultar orientações";
             } else {
                 avisoContribuicao.className = "mt-2 mb-0 small fw-bold";
@@ -57,3 +59,35 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("scroll", atualizarSecaoAtiva, { passive: true });
     atualizarSecaoAtiva();
 });
+const programacaoCultos = [
+    {
+        dia: "Quarta-feira",
+        titulo: "Culto",
+        horario: "19h30 - 21h30"
+    },
+    {
+        dia: "Domingo",
+        titulo: "Culto",
+        horario: "18h30 - 20h30"
+    }
+];
+
+function renderizarProgramacao(lista, container) {
+    if (!container) return;
+
+    container.innerHTML = lista
+        .map(
+            (item) => `
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <span class="badge text-bg-dark mb-2">${item.dia}</span>
+                        <h3 class="card-title h6">${item.titulo}</h3>
+                        <p class="card-text small mb-0">${item.horario}</p>
+                    </div>
+                </div>
+            </div>
+        `
+        )
+        .join("");
+}
